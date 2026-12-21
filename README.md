@@ -22,7 +22,7 @@ My portfolio showcases practical implementations, security investigations, techn
 | Project | Description |
 |---|---|
 | [AWS PrestaShop Cloud Deployment](https://github.com/KTrinity-Neo/cloud-security-projects/tree/main/01-aws-prestashop-cloud-deployment) | Deployment and security documentation of a cloud-hosted PrestaShop application using AWS EC2 and Amazon RDS. |
-| [Wazuh Security Monitoring]([https://github.com/KTrinity-Neo/wazuh-security-monitoring](https://github.com/KTrinity-Neo/soc-analyst-labs/tree/main/06-wazuh-security-monitoring)) | SIEM deployment, endpoint monitoring, security event analysis, and threat detection. |
+| [Wazuh Security Monitoring](https://github.com/KTrinity-Neo/wazuh-security-monitoring](https://github.com/KTrinity-Neo/soc-analyst-labs/tree/main/06-wazuh-security-monitoring)) | SIEM deployment, endpoint monitoring, security event analysis, and threat detection. |
 | [SOC Analyst Labs](https://github.com/KTrinity-Neo/soc-analyst-labs) | Practical SOC exercises covering log analysis, threat detection, and incident investigation. |
 | [GRC Cybersecurity Portfolio](https://github.com/KTrinity-Neo/grc-cybersecurity-portfolio) | Practical documentation covering cybersecurity governance, risk management, and compliance. |
 | [Network Design Projects](https://github.com/KTrinity-Neo/packet-tracer-network-designs) | Network design, configuration, and infrastructure security using Cisco Packet Tracer. |

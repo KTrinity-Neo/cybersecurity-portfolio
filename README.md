@@ -46,7 +46,7 @@ The repositories below contain practical exercises, project documentation, confi
 
 ### 4. Cloud Security & Infrastructure
 
-- **[AWS PrestaShop Cloud Deployment](https://github.com/KTrinity-Neo/cloud-security-projects/tree/main/01-aws-prestashop-cloud-deployment)** — A documented cloud deployment project using AWS EC2, Amazon RDS, VPC, security groups, Linux, Apache, PHP, and PrestaShop. The application and database are deployed on separate services, with security considerations documented.
+- **[AWS PrestaShop Cloud Deployment](https://github.com/KTrinity-Neo/aws-prestashop-cloud-deployment)** — A documented cloud deployment project using AWS EC2, Amazon RDS, VPC, security groups, Linux, Apache, PHP, and PrestaShop. The application and database are deployed on separate services, with security considerations documented.
 
 ### 5. Endpoint & Device Security
 

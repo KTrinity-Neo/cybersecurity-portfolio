@@ -60,6 +60,9 @@ I pursue professional certifications and structured training to strengthen my te
 |---|---|
 | Google Cybersecurity Professional Certificate | Google |
 | Cybersecurity Professional Certificate | ALX Africa |
+| Fortinet NSE 1 | Fortinet |
+| Fortinet NSE 2 | Fortinet |
+| Fortinet NSE 3 | Fortinet |
 | Vulnerability Management Foundation | Qualys |
 | Cybersecurity Training | Hagital Consulting |
 | Governance, Risk & Compliance (GRC) Training | Hagital Consulting |
